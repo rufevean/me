@@ -1,5 +1,7 @@
 # Dheeraj Chowdary — Roads & Systems
 
+EVERYTHING BELOW AND INSIDE THIS REPO IS AI SLOP
+
 A responsive portfolio homepage with dedicated Travel / Riding (`travel.html`) and Computers / Tech (`tech.html`) pages. Each category page shows only its matching published posts.
 
 ## Run locally
